@@ -1,0 +1,48 @@
+
+h2 {
+  font-family: sans-serif;
+  text-shadow: gray;
+  
+}
+
+
+.head1 {  
+  background-color: #00001A;
+
+} 
+
+.head2 {
+   background-color: #000047;
+}   
+
+.head3 {
+  background-color: #000075;
+}
+
+.head4 {
+  background-color: #0000A3;
+}
+
+.head5 {
+   background-color: #0000D1;
+}
+
+.head6 {
+   background-color: #0000FF;
+}
+
+.head7 {
+   background-color: #2E2EFF;
+}
+
+.head8 {
+   background-color: #5C5CFF;
+}
+
+.head9 {
+     background-color: #8A8AFF;
+}
+
+.head10 {
+  background-color: #B8B8FF;
+}
